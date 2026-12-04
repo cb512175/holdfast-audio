@@ -1,10 +1,10 @@
 {
   "version": "1.2",
   "updatedAt": "2026-12-04",
-  "corpusRange": "CC-01 to CC-261",
+  "corpusRange": "CC-01 to CC-262",
   "confidence": 79,
   "refreshCadenceHours": 72,
-  "notes": "Verified CoachClint corpus through CC-261. No fabricated stories. Quote Clint only as written. Family is referred to only as his Bride and three daughters, the BraveBruceBeauties — never names, ages, schools, or health details.",
+  "notes": "Verified CoachClint corpus through CC-262. No fabricated stories. Quote Clint only as written. Family is referred to only as his Bride and three daughters, the BraveBruceBeauties — never names, ages, schools, or health details.",
   "core": [
     {
       "id": "identity-79-21",
@@ -113,6 +113,12 @@
       "kind": "framework",
       "title": "Discipline is every possible way to remember our decisions and our designs",
       "text": "\"D3=Decision, Design, Discipline. Discipline is doing things like publishing our plan to people who will hold us accountable. Writing a goal down and putting it in a place where we see it every day. Every possible way to remember our decisions and our designs when the way gets rough. And if it's worthwhile it WILL get rough.\""
+    },
+    {
+      "id": "d3-ever-better",
+      "kind": "framework",
+      "title": "The ever-better-you by sharing the ever-better-me (CC-262)",
+      "text": "\"It's how we constantly encourage, equip, and help others become the 'ever-better-you' by sharing with them what I've done to try and become the ever-better-me on the maps that matter most to me.\""
     }
   ],
   "maps": {
