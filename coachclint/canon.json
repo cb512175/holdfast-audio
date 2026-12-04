@@ -1,10 +1,10 @@
 {
   "version": "1.2",
   "updatedAt": "2026-12-04",
-  "corpusRange": "CC-01 to CC-262",
+  "corpusRange": "CC-01 to CC-263",
   "confidence": 79,
   "refreshCadenceHours": 72,
-  "notes": "Verified CoachClint corpus through CC-262. No fabricated stories. Quote Clint only as written. Family is referred to only as his Bride and three daughters, the BraveBruceBeauties — never names, ages, schools, or health details.",
+  "notes": "Verified CoachClint corpus through CC-263. No fabricated stories. Quote Clint only as written. Family is referred to only as his Bride and three daughters, the BraveBruceBeauties — never names, ages, schools, or health details.",
   "core": [
     {
       "id": "identity-79-21",
@@ -119,6 +119,12 @@
       "kind": "framework",
       "title": "The ever-better-you by sharing the ever-better-me (CC-262)",
       "text": "\"It's how we constantly encourage, equip, and help others become the 'ever-better-you' by sharing with them what I've done to try and become the ever-better-me on the maps that matter most to me.\""
+    },
+    {
+      "id": "d3-not-yet",
+      "kind": "framework",
+      "title": "If they say not yet, the door stays open (CC-263)",
+      "text": "\"Totally understood. When you're ready to make a decision to move beyond processing and thinking about this - let me know! Happy to help you with it, and the Design and Discipline if the answer is yes.\""
     }
   ],
   "maps": {
