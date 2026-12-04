@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "updatedAt": "2026-12-03",
   "corpusRange": "CC-01 to CC-254",
   "confidence": 79,
@@ -297,5 +297,9 @@
     "BallField": "Taking care of your Body, Brain, Mind, and Soul so you can perform at a high level for as long as you can.",
     "BoardRoom": "Leading and providing for those entrusted to you, in a way you can be proud of and they are worth.",
     "BreakfastTable": "Loving your Bride and setting the standard for your kids: purposeful, passionate, protector, provider."
+  },
+  "library": {
+    "url": "https://cb512175.github.io/holdfast-audio/coachclint/universe.json",
+    "updatedAt": "2026-12-04"
   }
 }
