@@ -1,0 +1,312 @@
+{
+  "version": "1.0",
+  "updatedAt": "2026-12-05",
+  "source": "HoldFast CoachClint Media",
+  "totalItems": 10,
+  "refreshCadenceHours": 72,
+  "usage": "Real recordings of Clint only. Each item is a short, RC-approved segment of a public YouTube video, played through the embedUrl so only start to end plays. Offer at most one clip per reply and never repeat a clip in a huddle. Never offer a clip during the crisis protocol. Show the 'Watch on YouTube' link (watchUrl) as a fallback. Do not quote clips as written Canon.",
+  "items": [
+    {
+      "id": "bald-cpp",
+      "title": "Chase Pace Pull",
+      "topic": "Chase Pace Pull",
+      "source": "The BALD TRUTH Podcast with Coach Rick, Ep. 30",
+      "topics": [
+        "chase-pace-pull"
+      ],
+      "mapTags": [
+        "BoardRoom",
+        "BreakfastTable"
+      ],
+      "keywords": [
+        "chase pace pull",
+        "chase, pace, pull",
+        "who you're chasing",
+        "keep pace",
+        "pulling someone behind you",
+        "pull someone up",
+        "running with people",
+        "words to work",
+        "put your words to work"
+      ],
+      "videoId": "Hctwxyhkti0",
+      "start": 266,
+      "end": 320,
+      "lengthSec": 54,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Hctwxyhkti0?start=266&end=320&rel=0&modestbranding=1&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=Hctwxyhkti0&t=266s",
+      "label": "Hear Clint on Chase Pace Pull (54s)",
+      "approved": true
+    },
+    {
+      "id": "mtm-ae",
+      "title": "Achievement Equation",
+      "topic": "Achievement Equation",
+      "source": "VALOR Media Network, MTM",
+      "topics": [
+        "achievement-equation"
+      ],
+      "mapTags": [
+        "BoardRoom",
+        "BallField"
+      ],
+      "keywords": [
+        "achievement equation",
+        "angles plus allies plus advantages",
+        "talent and treasure",
+        "surround yourself",
+        "who you surround yourself with"
+      ],
+      "videoId": "cgILnW2BLhs",
+      "start": 1881,
+      "end": 1930,
+      "lengthSec": 49,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/cgILnW2BLhs?start=1881&end=1930&rel=0&modestbranding=1&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=cgILnW2BLhs&t=1881s",
+      "label": "Hear Clint on Achievement Equation (49s)",
+      "approved": true
+    },
+    {
+      "id": "sig-five-words",
+      "title": "Five Outcomes (Bad to Elite)",
+      "topic": "the Five Outcomes",
+      "source": "PursuingElite keynote, 2019",
+      "topics": [
+        "pursuing-elite"
+      ],
+      "mapTags": [
+        "BoardRoom",
+        "BallField"
+      ],
+      "keywords": [
+        "five outcomes",
+        "five words",
+        "bad average good excellent elite",
+        "elite",
+        "mediocrity",
+        "pursuing elite",
+        "distill it into one word",
+        "how good do you want to be"
+      ],
+      "videoId": "LLocH6NlDzA",
+      "start": 304,
+      "end": 348,
+      "lengthSec": 44,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/LLocH6NlDzA?start=304&end=348&rel=0&modestbranding=1&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=LLocH6NlDzA&t=304s",
+      "label": "Hear Clint on the Five Outcomes (44s)",
+      "approved": true
+    },
+    {
+      "id": "sig-d3",
+      "title": "D3: Decision, Design, Discipline",
+      "topic": "D3",
+      "source": "PursuingElite keynote, 2019",
+      "topics": [
+        "d3"
+      ],
+      "mapTags": [
+        "BoardRoom",
+        "BallField"
+      ],
+      "keywords": [
+        "d3",
+        "decision design discipline",
+        "decision, design, discipline",
+        "dangerous not reckless",
+        "stay faithful to our decisions",
+        "aggregate information"
+      ],
+      "videoId": "LLocH6NlDzA",
+      "start": 1045,
+      "end": 1076,
+      "lengthSec": 31,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/LLocH6NlDzA?start=1045&end=1076&rel=0&modestbranding=1&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=LLocH6NlDzA&t=1045s",
+      "label": "Hear Clint on D3 (31s)",
+      "approved": true
+    },
+    {
+      "id": "foc-archer",
+      "title": "Archer & the Arrows",
+      "topic": "Archer & the Arrows",
+      "source": "Forces of Character, Ep. 13",
+      "topics": [
+        "archer-arrows"
+      ],
+      "mapTags": [
+        "BreakfastTable",
+        "BoardRoom"
+      ],
+      "keywords": [
+        "archer",
+        "archer and the arrows",
+        "sending",
+        "multiplier",
+        "a guy who goes",
+        "make a difference where they aim"
+      ],
+      "videoId": "nB-8dxWGbtc",
+      "start": 2016,
+      "end": 2047,
+      "lengthSec": 31,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/nB-8dxWGbtc?start=2016&end=2047&rel=0&modestbranding=1&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=nB-8dxWGbtc&t=2016s",
+      "label": "Hear Clint on Archer & the Arrows (31s)",
+      "approved": true
+    },
+    {
+      "id": "bp-onreloading",
+      "title": "OnReloading",
+      "topic": "OnReloading",
+      "source": "The BluePrint, Ep. 71",
+      "topics": [
+        "onreloading"
+      ],
+      "mapTags": [
+        "BoardRoom",
+        "BallField"
+      ],
+      "keywords": [
+        "onreloading",
+        "reload",
+        "reloading",
+        "relax",
+        "revelry",
+        "review rest recover revel",
+        "recharge",
+        "burnout"
+      ],
+      "videoId": "otN4cC1LCy8",
+      "start": 2080,
+      "end": 2122,
+      "lengthSec": 42,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/otN4cC1LCy8?start=2080&end=2122&rel=0&modestbranding=1&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=otN4cC1LCy8&t=2080s",
+      "label": "Hear Clint on OnReloading (42s)",
+      "approved": true
+    },
+    {
+      "id": "mikedrop-swim-clip",
+      "title": "Swim As Far As You Can See",
+      "topic": "Swimming As Far As You Can See",
+      "source": "Mike Ritland, Hell Week vs NFL Tryouts",
+      "topics": [
+        "hell-week"
+      ],
+      "mapTags": [
+        "BallField"
+      ],
+      "keywords": [
+        "swim as far as you can see",
+        "swim the ocean",
+        "hell week",
+        "one step at a time",
+        "next thing",
+        "overwhelmed",
+        "too far",
+        "friday on sunday",
+        "the whole ocean",
+        "take it one"
+      ],
+      "videoId": "gNrrjRqXuoI",
+      "start": 827,
+      "end": 860,
+      "lengthSec": 33,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/gNrrjRqXuoI?start=827&end=860&rel=0&modestbranding=1&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=gNrrjRqXuoI&t=827s",
+      "label": "Hear Clint on Swimming As Far As You Can See (33s)",
+      "approved": true
+    },
+    {
+      "id": "mikedrop-snap",
+      "title": "Every Snap",
+      "topic": "Every Snap",
+      "source": "Mike Ritland, Mike Drop Ep. 286",
+      "topics": [
+        "every-snap"
+      ],
+      "mapTags": [
+        "BallField"
+      ],
+      "keywords": [
+        "every snap",
+        "earn the right to lead",
+        "earn the right",
+        "fourth quarter",
+        "losing game",
+        "how you show up",
+        "trust me",
+        "naval academy football",
+        "show up when losing"
+      ],
+      "videoId": "uUCjFIYUI8I",
+      "start": 7730,
+      "end": 7771,
+      "lengthSec": 41,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/uUCjFIYUI8I?start=7730&end=7771&rel=0&modestbranding=1&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=uUCjFIYUI8I&t=7730s",
+      "label": "Hear Clint on Every Snap (41s)",
+      "approved": true
+    },
+    {
+      "id": "mikedrop-edge",
+      "title": "The Edge: Don't Sit in Shame",
+      "topic": "The Edge",
+      "source": "Mike Ritland, Mike Drop Ep. 286",
+      "topics": [
+        "signature-stories"
+      ],
+      "mapTags": [
+        "BallField",
+        "BoardRoom"
+      ],
+      "keywords": [
+        "the edge",
+        "shame",
+        "anthony hopkins",
+        "die in the wilderness",
+        "wilderness",
+        "what they should have done",
+        "should have done"
+      ],
+      "videoId": "uUCjFIYUI8I",
+      "start": 6577,
+      "end": 6626,
+      "lengthSec": 49,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/uUCjFIYUI8I?start=6577&end=6626&rel=0&modestbranding=1&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=uUCjFIYUI8I&t=6577s",
+      "label": "Hear Clint on The Edge (49s)",
+      "approved": true
+    },
+    {
+      "id": "ctl-story",
+      "title": "Carry The Load: Who Are You Carrying?",
+      "topic": "Carry The Load",
+      "source": "Carry The Load",
+      "topics": [
+        "carry-the-load"
+      ],
+      "mapTags": [
+        "BoardRoom",
+        "BreakfastTable"
+      ],
+      "keywords": [
+        "carry the load",
+        "who are you carrying",
+        "who you carrying",
+        "memorial day",
+        "road march",
+        "lost friends"
+      ],
+      "videoId": "3ck3IKfdNAU",
+      "start": 56,
+      "end": 97,
+      "lengthSec": 41,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/3ck3IKfdNAU?start=56&end=97&rel=0&modestbranding=1&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=3ck3IKfdNAU&t=56s",
+      "label": "Hear Clint on Carry The Load (41s)",
+      "approved": true
+    }
+  ]
+}
