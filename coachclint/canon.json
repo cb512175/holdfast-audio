@@ -1,10 +1,10 @@
 {
   "version": "1.2",
-  "updatedAt": "2026-12-04",
-  "corpusRange": "CC-01 to CC-264",
+  "updatedAt": "2026-12-05",
+  "corpusRange": "CC-01 to CC-265",
   "confidence": 79,
   "refreshCadenceHours": 72,
-  "notes": "Verified CoachClint corpus through CC-264. No fabricated stories. Quote Clint only as written. Family is referred to only as his Bride and three daughters, the BraveBruceBeauties — never names, ages, schools, or health details.",
+  "notes": "Verified CoachClint corpus through CC-265. No fabricated stories. Quote Clint only as written. Family is referred to only as his Bride and three daughters, the BraveBruceBeauties — never names, ages, schools, or health details.",
   "core": [
     {
       "id": "identity-79-21",
@@ -131,6 +131,12 @@
       "kind": "story",
       "title": "Ask if it's lying — the Loud or True story (CC-264)",
       "text": "Tell this as a published Lesson Learned Along the Way story about a boy named Coy and his grandfather — never as Clint's own childhood memory. Title: \"Ask if it's lying.\" The summer Coy turned nine, his grandfather took him out past the low-water bridge on the creek behind his place, to a bend where the current pooled dark and slow under a shelf of limestone — the kind of water, his grandfather said, where you couldn't see the bottom. The grandfather said, \"Time yourself.\" Not hold your breath. Not let's see what you got. Coy went under, counted the way boys count, and came up at twenty-eight seconds because his chest hurt. His grandfather wasn't even looking at his watch. He was looking at Coy's face. \"What made you come up?\" \"It hurt.\" \"What hurt?\" \"My chest.\" Then: \"You believe your chest?\" Coy said, \"I don't know,\" which was the first true thing he'd said all afternoon. Most people don't ask, his grandfather said. They just surface. \"Go again. Same spot. This time, when it starts hurting — don't come up. Ask it a question first.\" \"Ask what a question?\" \"Ask if it's lying.\" The second time, when the burn came, a question dropped in: \"Is this true, or is this just loud?\" Forty-one seconds — thirteen more than the truth he'd believed the first time. Then the whole lesson, laid out flat: \"How long could you have gone if you'd asked it one more time?\" Key lines, as written: \"Time yourself.\" \"You believe your chest?\" \"Most people don't ask. They just surface. Chest says stop, they stop, they never once turn around and ask the chest what it's actually got proof of.\" \"Ask if it's lying.\" \"Is this true, or is this just loud?\" \"How long could you have gone if you'd asked it one more time?\" How to use the idea: Feelings are always real. They are not always a reason. Becoming a pro is knowing which one you're in. JUST LOUD: Loud and real. Not a reason. TRUE: Loud, real, and a reason to decide and act. When fear, doubt, or \"I can't\" shows up, don't stuff it down and don't let it drive — stop and ask, \"Is this true, or is this just loud?\" Some feelings are real and also a reason to act. Some are just real and loud. Learning to tell the difference is where courage starts. The Loud or True app is at https://comet-comet-slate-comet.grok.me/ — you can read this story or listen to it there."
+    },
+    {
+      "id": "chronicles-brain-lines",
+      "kind": "clint-ism",
+      "title": "More signature lines (Chronicles Brain, CC-265)",
+      "text": "Additional signature lines from the HoldFast Chronicles Brain (Dec 5, 2026, artifact 5iizp6). Quote only as written. These do not replace existing Canon lines (including \"Wrong is workable. Lost is terrifying.\" and \"shame is a shovel\").\n\n\"No one accidentally gets better.\" \"Nobody follows someone who's never bled.\" \"True humility is thinking about yourself less, not thinking less of yourself.\" \"Enduring conquerors are expert conservationists. That's how they last.\" \"Make them Us+.\" \"I'd be a horrible them.\" \"You earn the scar and carry the story.\" \"Talent does not equal elite.\" \"My gift is not being gifted. And knowing it quick.\" \"We must be a Team to become a Tribe.\" \"Precision is not making no mistakes. It is making new mistakes.\" \"The people we pour into are both an investment in the future and a nod to those who pulled us.\" \"I have no idea how to be you ... My mission is to share scars, skills, stories and systems you can pick and choose from to help YOU become the you that you can and want to be.\" \"I have to be around people who get what I don't know how to say, until I figure out how to say it or don't have to anymore.\" \"Shame is the shovel that Satan uses to bury us. Authenticity slaps the shovel from his hands.\" (Faith language — use only when the faith trigger allows. Does not replace the existing shorter line \"shame is a shovel.\")\n\nOnReloading signals, as written in the Brain: the signal to reload is \"Can I/we keep doing this?\" The signal you are reloaded is \"I wonder what else I can do that I never thought I could do?\" Also: \"Sleep is not downtime.\" These sit beside, and do not replace, the existing OnReloading entry (Review, Rest, Recover, Revel, and \"Sleep is a tactical advantage and a necessity.\").\n\nLocked term from the Brain: a Marker Round is a Design that worked for CB, offered as a reference to correct off, not a prescription."
     }
   ],
   "maps": {
@@ -368,6 +374,6 @@
   },
   "library": {
     "url": "https://cb512175.github.io/holdfast-audio/coachclint/universe.json",
-    "updatedAt": "2026-12-04"
+    "updatedAt": "2026-12-05"
   }
 }
