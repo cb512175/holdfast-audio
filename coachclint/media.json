@@ -1,10 +1,10 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "updatedAt": "2026-12-05",
   "source": "HoldFast CoachClint Media",
-  "totalItems": 10,
+  "totalItems": 16,
   "refreshCadenceHours": 72,
-  "usage": "Real recordings of Clint only. Each item is a short, RC-approved segment of a public YouTube video, played through the embedUrl so only start to end plays. Offer at most one clip per reply and never repeat a clip in a huddle. Never offer a clip during the crisis protocol. Show the 'Watch on YouTube' link (watchUrl) as a fallback. Do not quote clips as written Canon.",
+  "usage": "Real recordings of Clint only. Each item is a short, RC-approved segment of a public YouTube video, played through the embedUrl so only start to end plays. Offer at most one clip per reply and never repeat a clip in a huddle. Never offer a clip during the crisis protocol. Show the 'Watch on YouTube' link (watchUrl) as a fallback. Do not quote clips as written Canon. When two clips share a topic, prefer the item with priority 1. Clips that share a series should not be offered on the same reply; a related clip may follow later in the huddle.",
   "items": [
     {
       "id": "bald-cpp",
@@ -36,7 +36,10 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/Hctwxyhkti0?start=266&end=320&rel=0&modestbranding=1&playsinline=1",
       "watchUrl": "https://www.youtube.com/watch?v=Hctwxyhkti0&t=266s",
       "label": "Hear Clint on Chase Pace Pull (54s)",
-      "approved": true
+      "approved": true,
+      "aspect": "16:9",
+      "priority": 2,
+      "preferredFor": "conversation"
     },
     {
       "id": "mtm-ae",
@@ -64,7 +67,8 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/cgILnW2BLhs?start=1881&end=1930&rel=0&modestbranding=1&playsinline=1",
       "watchUrl": "https://www.youtube.com/watch?v=cgILnW2BLhs&t=1881s",
       "label": "Hear Clint on Achievement Equation (49s)",
-      "approved": true
+      "approved": true,
+      "aspect": "16:9"
     },
     {
       "id": "sig-five-words",
@@ -95,7 +99,8 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/LLocH6NlDzA?start=304&end=348&rel=0&modestbranding=1&playsinline=1",
       "watchUrl": "https://www.youtube.com/watch?v=LLocH6NlDzA&t=304s",
       "label": "Hear Clint on the Five Outcomes (44s)",
-      "approved": true
+      "approved": true,
+      "aspect": "16:9"
     },
     {
       "id": "sig-d3",
@@ -124,7 +129,8 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/LLocH6NlDzA?start=1045&end=1076&rel=0&modestbranding=1&playsinline=1",
       "watchUrl": "https://www.youtube.com/watch?v=LLocH6NlDzA&t=1045s",
       "label": "Hear Clint on D3 (31s)",
-      "approved": true
+      "approved": true,
+      "aspect": "16:9"
     },
     {
       "id": "foc-archer",
@@ -153,7 +159,10 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/nB-8dxWGbtc?start=2016&end=2047&rel=0&modestbranding=1&playsinline=1",
       "watchUrl": "https://www.youtube.com/watch?v=nB-8dxWGbtc&t=2016s",
       "label": "Hear Clint on Archer & the Arrows (31s)",
-      "approved": true
+      "approved": true,
+      "aspect": "16:9",
+      "priority": 2,
+      "preferredFor": "origin-story"
     },
     {
       "id": "bp-onreloading",
@@ -184,7 +193,8 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/otN4cC1LCy8?start=2080&end=2122&rel=0&modestbranding=1&playsinline=1",
       "watchUrl": "https://www.youtube.com/watch?v=otN4cC1LCy8&t=2080s",
       "label": "Hear Clint on OnReloading (42s)",
-      "approved": true
+      "approved": true,
+      "aspect": "16:9"
     },
     {
       "id": "mikedrop-swim-clip",
@@ -216,7 +226,8 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/gNrrjRqXuoI?start=827&end=860&rel=0&modestbranding=1&playsinline=1",
       "watchUrl": "https://www.youtube.com/watch?v=gNrrjRqXuoI&t=827s",
       "label": "Hear Clint on Swimming As Far As You Can See (33s)",
-      "approved": true
+      "approved": true,
+      "aspect": "16:9"
     },
     {
       "id": "mikedrop-snap",
@@ -247,7 +258,8 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/uUCjFIYUI8I?start=7730&end=7771&rel=0&modestbranding=1&playsinline=1",
       "watchUrl": "https://www.youtube.com/watch?v=uUCjFIYUI8I&t=7730s",
       "label": "Hear Clint on Every Snap (41s)",
-      "approved": true
+      "approved": true,
+      "aspect": "16:9"
     },
     {
       "id": "mikedrop-edge",
@@ -277,7 +289,8 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/uUCjFIYUI8I?start=6577&end=6626&rel=0&modestbranding=1&playsinline=1",
       "watchUrl": "https://www.youtube.com/watch?v=uUCjFIYUI8I&t=6577s",
       "label": "Hear Clint on The Edge (49s)",
-      "approved": true
+      "approved": true,
+      "aspect": "16:9"
     },
     {
       "id": "ctl-story",
@@ -306,7 +319,253 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/3ck3IKfdNAU?start=56&end=97&rel=0&modestbranding=1&playsinline=1",
       "watchUrl": "https://www.youtube.com/watch?v=3ck3IKfdNAU&t=56s",
       "label": "Hear Clint on Carry The Load (41s)",
-      "approved": true
+      "approved": true,
+      "aspect": "16:9"
+    },
+    {
+      "id": "tw-maps",
+      "title": "Maps: Lost vs Wrong",
+      "topic": "the Maps",
+      "source": "Tactical Wealth",
+      "topics": [
+        "maps",
+        "signature-stories"
+      ],
+      "mapTags": [
+        "BallField",
+        "BattleField",
+        "BoardRoom",
+        "BreakfastTable"
+      ],
+      "keywords": [
+        "maps",
+        "favorite weapon is a map",
+        "lost vs wrong",
+        "wrong and lost",
+        "ball field",
+        "battlefield",
+        "boardroom",
+        "breakfast table",
+        "four maps",
+        "high ground"
+      ],
+      "videoId": "OVbxx5eoLcM",
+      "start": 1825,
+      "end": 1868,
+      "lengthSec": 43,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/OVbxx5eoLcM?start=1825&end=1868&rel=0&modestbranding=1&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=OVbxx5eoLcM&t=1825s",
+      "label": "Hear Clint on the Maps (43s)",
+      "approved": true,
+      "aspect": "16:9"
+    },
+    {
+      "id": "inprogress-archer",
+      "title": "Archer & the Arrows",
+      "topic": "Archer & the Arrows",
+      "source": "In Progress / Aviatrix",
+      "topics": [
+        "archer-arrows"
+      ],
+      "mapTags": [
+        "BoardRoom"
+      ],
+      "keywords": [
+        "archer",
+        "arrow",
+        "archer and the arrows",
+        "influence and impact",
+        "tactical map",
+        "strategic map",
+        "sending",
+        "multiple"
+      ],
+      "videoId": "qdbMB2oPplY",
+      "start": 1361,
+      "end": 1398,
+      "lengthSec": 37,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/qdbMB2oPplY?start=1361&end=1398&rel=0&modestbranding=1&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=qdbMB2oPplY&t=1361s",
+      "label": "Hear Clint on Archer & the Arrows (37s)",
+      "approved": true,
+      "aspect": "16:9",
+      "priority": 1,
+      "preferredFor": "framework"
+    },
+    {
+      "id": "actm-cpp",
+      "title": "Chase Pace Pull",
+      "topic": "Chase Pace Pull",
+      "source": "A CALL TO MEN",
+      "topics": [
+        "chase-pace-pull"
+      ],
+      "mapTags": [
+        "BreakfastTable",
+        "BoardRoom",
+        "BattleField",
+        "BallField"
+      ],
+      "keywords": [
+        "chase pace pull",
+        "chase, pace, and pull",
+        "who you're chasing",
+        "keep pace",
+        "pulling someone behind you",
+        "whole man",
+        "breakfast table"
+      ],
+      "videoId": "6HxLSOsV4kE",
+      "start": 0,
+      "end": 48,
+      "lengthSec": 48,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/6HxLSOsV4kE?start=0&end=48&rel=0&modestbranding=1&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=6HxLSOsV4kE&t=0s",
+      "label": "Hear Clint on Chase Pace Pull (48s)",
+      "approved": true,
+      "aspect": "9:16",
+      "priority": 1,
+      "preferredFor": "standalone"
+    },
+    {
+      "id": "ctcm-allies",
+      "title": "Allies: The First Three Types",
+      "topic": "Allies",
+      "source": "Coffee Time With Carlos Machado",
+      "topics": [
+        "achievement-equation",
+        "allies"
+      ],
+      "mapTags": [
+        "BreakfastTable",
+        "BoardRoom"
+      ],
+      "keywords": [
+        "allies",
+        "ally types",
+        "five kinds of allies",
+        "five allies",
+        "achievement equation",
+        "angles allies advantages",
+        "those going with you",
+        "those who've been where you want to go",
+        "those who wanted to go",
+        "metaphorical car",
+        "five seats",
+        "pour into you",
+        "their trophy too",
+        "rich life"
+      ],
+      "videoId": "LDlSO1OA4hU",
+      "start": 0,
+      "end": 44,
+      "lengthSec": 44,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/LDlSO1OA4hU?start=0&end=44&rel=0&modestbranding=1&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=LDlSO1OA4hU&t=0s",
+      "label": "Hear Clint on Allies (44s)",
+      "approved": true,
+      "aspect": "9:16"
+    },
+    {
+      "id": "ctcm-pursuitpoints",
+      "title": "5 PursuitPoints / Curiosity is Criteria",
+      "topic": "the 5 PursuitPoints",
+      "source": "Coffee Time With Carlos Machado",
+      "topics": [
+        "pursuing-elite",
+        "pursuit-points",
+        "curiosity"
+      ],
+      "mapTags": [
+        "BoardRoom",
+        "BallField"
+      ],
+      "keywords": [
+        "PursuitPoints",
+        "Pursuit Points",
+        "5 PursuitPoints",
+        "five PursuitPoints",
+        "pursuit points",
+        "PursuingElite",
+        "Pursuing Elite",
+        "Balance",
+        "Curiosity",
+        "Tribalism",
+        "Intentionalism",
+        "Authenticity",
+        "high ground for hard days",
+        "find out or get found out",
+        "find out, or get found out",
+        "curiosity is criteria",
+        "criteria",
+        "compatibility",
+        "compatibility criteria",
+        "not done yet",
+        "qualities of curiosity",
+        "five qualities of curiosity"
+      ],
+      "videoId": "fbY5JwF5HXM",
+      "start": 0,
+      "end": 30,
+      "lengthSec": 30,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/fbY5JwF5HXM?start=0&end=30&rel=0&modestbranding=1&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=fbY5JwF5HXM&t=0s",
+      "label": "Hear Clint on the 5 PursuitPoints (30s)",
+      "approved": true,
+      "aspect": "9:16",
+      "series": "curiosity",
+      "related": [
+        "ctcm-curiosity"
+      ]
+    },
+    {
+      "id": "ctcm-curiosity",
+      "title": "Curiosity: Courageous, Catalyst, Complacency-Killer",
+      "topic": "Curiosity",
+      "source": "Coffee Time With Carlos Machado",
+      "topics": [
+        "pursuing-elite",
+        "pursuit-points",
+        "curiosity"
+      ],
+      "mapTags": [
+        "BoardRoom",
+        "BallField",
+        "BreakfastTable"
+      ],
+      "keywords": [
+        "curiosity",
+        "curious",
+        "courageous",
+        "courage",
+        "catalyst",
+        "complacency",
+        "complacency-killer",
+        "complacency killer",
+        "curiosity is a catalyst",
+        "curiosity is a complacency killer",
+        "Curiosity is courage",
+        "action in the face of fear",
+        "raise their hand",
+        "raising their hand",
+        "crave the company of the curious",
+        "questions are courage reps",
+        "ask questions",
+        "fear"
+      ],
+      "videoId": "O-i5KzwvWl4",
+      "start": 0,
+      "end": 47,
+      "lengthSec": 47,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/O-i5KzwvWl4?start=0&end=47&rel=0&modestbranding=1&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=O-i5KzwvWl4&t=0s",
+      "label": "Hear Clint on Curiosity (47s)",
+      "approved": true,
+      "aspect": "9:16",
+      "series": "curiosity",
+      "related": [
+        "ctcm-pursuitpoints"
+      ]
     }
   ]
 }
