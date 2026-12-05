@@ -1,8 +1,8 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "updatedAt": "2026-12-05",
   "source": "HoldFast CoachClint Media",
-  "totalItems": 16,
+  "totalItems": 17,
   "refreshCadenceHours": 72,
   "usage": "Real recordings of Clint only. Each item is a short, RC-approved segment of a public YouTube video, played through the embedUrl so only start to end plays. Offer at most one clip per reply and never repeat a clip in a huddle. Never offer a clip during the crisis protocol. Show the 'Watch on YouTube' link (watchUrl) as a fallback. Do not quote clips as written Canon. When two clips share a topic, prefer the item with priority 1. Clips that share a series should not be offered on the same reply; a related clip may follow later in the huddle.",
   "items": [
@@ -464,7 +464,10 @@
       "watchUrl": "https://www.youtube.com/watch?v=LDlSO1OA4hU&t=0s",
       "label": "Hear Clint on Allies (44s)",
       "approved": true,
-      "aspect": "9:16"
+      "aspect": "9:16",
+      "related": [
+        "makeready-mentors"
+      ]
     },
     {
       "id": "ctcm-pursuitpoints",
@@ -515,7 +518,8 @@
       "aspect": "9:16",
       "series": "curiosity",
       "related": [
-        "ctcm-curiosity"
+        "ctcm-curiosity",
+        "makeready-mentors"
       ]
     },
     {
@@ -564,6 +568,62 @@
       "aspect": "9:16",
       "series": "curiosity",
       "related": [
+        "ctcm-pursuitpoints"
+      ]
+    },
+    {
+      "id": "makeready-mentors",
+      "title": "Who's Your Mentor?",
+      "topic": "Mentors",
+      "source": "MakeReady",
+      "topics": [
+        "allies",
+        "pursuit-points",
+        "d3"
+      ],
+      "mapTags": [
+        "BreakfastTable"
+      ],
+      "keywords": [
+        "allies",
+        "those who've been where you want to go",
+        "been where you're going",
+        "those who've been where you're going",
+        "mentor",
+        "mentors",
+        "who's your mentor",
+        "PursuitPoints",
+        "Pursuit Points",
+        "Balance",
+        "intentional",
+        "Intentionalism",
+        "being intentional",
+        "fatherhood",
+        "reps",
+        "10,000 reps",
+        "10000 reps",
+        "ten thousand reps",
+        "BreakfastTable",
+        "breakfast table",
+        "D3",
+        "Design",
+        "D3 Design",
+        "how do you do that",
+        "love and lead",
+        "ignorance is not an option",
+        "finding mentors"
+      ],
+      "videoId": "sDyv7D8lzTA",
+      "start": 0,
+      "end": 54,
+      "lengthSec": 54,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/sDyv7D8lzTA?start=0&end=54&rel=0&modestbranding=1&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=sDyv7D8lzTA&t=0s",
+      "label": "Hear Clint on Mentors (54s)",
+      "approved": true,
+      "aspect": "9:16",
+      "related": [
+        "ctcm-allies",
         "ctcm-pursuitpoints"
       ]
     }
