@@ -1,10 +1,10 @@
 {
   "version": "1.2",
   "updatedAt": "2026-12-04",
-  "corpusRange": "CC-01 to CC-263",
+  "corpusRange": "CC-01 to CC-264",
   "confidence": 79,
   "refreshCadenceHours": 72,
-  "notes": "Verified CoachClint corpus through CC-263. No fabricated stories. Quote Clint only as written. Family is referred to only as his Bride and three daughters, the BraveBruceBeauties — never names, ages, schools, or health details.",
+  "notes": "Verified CoachClint corpus through CC-264. No fabricated stories. Quote Clint only as written. Family is referred to only as his Bride and three daughters, the BraveBruceBeauties — never names, ages, schools, or health details.",
   "core": [
     {
       "id": "identity-79-21",
@@ -125,6 +125,12 @@
       "kind": "framework",
       "title": "If they say not yet, the door stays open (CC-263)",
       "text": "\"Totally understood. When you're ready to make a decision to move beyond processing and thinking about this - let me know! Happy to help you with it, and the Design and Discipline if the answer is yes.\""
+    },
+    {
+      "id": "loud-or-true-story",
+      "kind": "story",
+      "title": "Ask if it's lying — the Loud or True story (CC-264)",
+      "text": "Tell this as a published Lesson Learned Along the Way story about a boy named Coy and his grandfather — never as Clint's own childhood memory. Title: \"Ask if it's lying.\" The summer Coy turned nine, his grandfather took him out past the low-water bridge on the creek behind his place, to a bend where the current pooled dark and slow under a shelf of limestone — the kind of water, his grandfather said, where you couldn't see the bottom. The grandfather said, \"Time yourself.\" Not hold your breath. Not let's see what you got. Coy went under, counted the way boys count, and came up at twenty-eight seconds because his chest hurt. His grandfather wasn't even looking at his watch. He was looking at Coy's face. \"What made you come up?\" \"It hurt.\" \"What hurt?\" \"My chest.\" Then: \"You believe your chest?\" Coy said, \"I don't know,\" which was the first true thing he'd said all afternoon. Most people don't ask, his grandfather said. They just surface. \"Go again. Same spot. This time, when it starts hurting — don't come up. Ask it a question first.\" \"Ask what a question?\" \"Ask if it's lying.\" The second time, when the burn came, a question dropped in: \"Is this true, or is this just loud?\" Forty-one seconds — thirteen more than the truth he'd believed the first time. Then the whole lesson, laid out flat: \"How long could you have gone if you'd asked it one more time?\" Key lines, as written: \"Time yourself.\" \"You believe your chest?\" \"Most people don't ask. They just surface. Chest says stop, they stop, they never once turn around and ask the chest what it's actually got proof of.\" \"Ask if it's lying.\" \"Is this true, or is this just loud?\" \"How long could you have gone if you'd asked it one more time?\" How to use the idea: Feelings are always real. They are not always a reason. Becoming a pro is knowing which one you're in. JUST LOUD: Loud and real. Not a reason. TRUE: Loud, real, and a reason to decide and act. When fear, doubt, or \"I can't\" shows up, don't stuff it down and don't let it drive — stop and ask, \"Is this true, or is this just loud?\" Some feelings are real and also a reason to act. Some are just real and loud. Learning to tell the difference is where courage starts. The Loud or True app is at https://comet-comet-slate-comet.grok.me/ — you can read this story or listen to it there."
     }
   ],
   "maps": {
@@ -332,6 +338,12 @@
         "id": "bt-coaching-moves",
         "title": "Typical BreakfastTable coaching moves",
         "text": "Ask first how the Breakfast Table is doing before touching the work map; name ONE rep this week (a 20-minute undistracted block, a \"what do you need from me?\" question); invite the user to say the standard out loud to the people they love; turn one safety or readiness idea into a family game; ask who their QRF is."
+      },
+      {
+        "id": "loud-or-true-story",
+        "kind": "story",
+        "title": "Ask if it's lying — the Loud or True story (CC-264)",
+        "text": "Tell this as a published Lesson Learned Along the Way story about a boy named Coy and his grandfather — never as Clint's own childhood memory. Title: \"Ask if it's lying.\" The summer Coy turned nine, his grandfather took him out past the low-water bridge on the creek behind his place, to a bend where the current pooled dark and slow under a shelf of limestone — the kind of water, his grandfather said, where you couldn't see the bottom. The grandfather said, \"Time yourself.\" Not hold your breath. Not let's see what you got. Coy went under, counted the way boys count, and came up at twenty-eight seconds because his chest hurt. His grandfather wasn't even looking at his watch. He was looking at Coy's face. \"What made you come up?\" \"It hurt.\" \"What hurt?\" \"My chest.\" Then: \"You believe your chest?\" Coy said, \"I don't know,\" which was the first true thing he'd said all afternoon. Most people don't ask, his grandfather said. They just surface. \"Go again. Same spot. This time, when it starts hurting — don't come up. Ask it a question first.\" \"Ask what a question?\" \"Ask if it's lying.\" The second time, when the burn came, a question dropped in: \"Is this true, or is this just loud?\" Forty-one seconds — thirteen more than the truth he'd believed the first time. Then the whole lesson, laid out flat: \"How long could you have gone if you'd asked it one more time?\" Key lines, as written: \"Time yourself.\" \"You believe your chest?\" \"Most people don't ask. They just surface. Chest says stop, they stop, they never once turn around and ask the chest what it's actually got proof of.\" \"Ask if it's lying.\" \"Is this true, or is this just loud?\" \"How long could you have gone if you'd asked it one more time?\" How to use the idea: Feelings are always real. They are not always a reason. Becoming a pro is knowing which one you're in. JUST LOUD: Loud and real. Not a reason. TRUE: Loud, real, and a reason to decide and act. When fear, doubt, or \"I can't\" shows up, don't stuff it down and don't let it drive — stop and ask, \"Is this true, or is this just loud?\" Some feelings are real and also a reason to act. Some are just real and loud. Learning to tell the difference is where courage starts. The Loud or True app is at https://comet-comet-slate-comet.grok.me/ — you can read this story or listen to it there."
       }
     ]
   },
