@@ -1,8 +1,8 @@
 {
-  "version": "1.2",
-  "updatedAt": "2026-12-05",
+  "version": "1.3",
+  "updatedAt": "2026-12-08",
   "source": "HoldFast CoachClint Media",
-  "totalItems": 17,
+  "totalItems": 18,
   "refreshCadenceHours": 72,
   "usage": "Real recordings of Clint only. Each item is a short, RC-approved segment of a public YouTube video, played through the embedUrl so only start to end plays. Offer at most one clip per reply and never repeat a clip in a huddle. Never offer a clip during the crisis protocol. Show the 'Watch on YouTube' link (watchUrl) as a fallback. Do not quote clips as written Canon. When two clips share a topic, prefer the item with priority 1. Clips that share a series should not be offered on the same reply; a related clip may follow later in the huddle.",
   "items": [
@@ -626,6 +626,42 @@
         "ctcm-allies",
         "ctcm-pursuitpoints"
       ]
+    },
+    {
+      "id": "hf-four-mountains",
+      "title": "Easier Is Not Easy, and It's Not Settling",
+      "topic": "The Four Mountains",
+      "source": "HoldFast, CoachClint video challenge",
+      "topics": [
+        "four-mountains"
+      ],
+      "mapTags": [
+        "BoardRoom"
+      ],
+      "keywords": [
+        "four mountains",
+        "the four mountains",
+        "four fables",
+        "easier mountain",
+        "easy mountain",
+        "hard mountain",
+        "hard for hard sake",
+        "hard for hard's sake",
+        "settling",
+        "not settling",
+        "right season",
+        "easier is not easy",
+        "decision crossroads"
+      ],
+      "videoId": "h1UhJBGIVDA",
+      "start": 99,
+      "end": 131,
+      "lengthSec": 32,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/h1UhJBGIVDA?start=99&end=131&rel=0&modestbranding=1&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=h1UhJBGIVDA&t=99s",
+      "label": "Hear Clint on The Four Mountains (32s)",
+      "approved": true,
+      "aspect": "10:9"
     }
   ]
 }
