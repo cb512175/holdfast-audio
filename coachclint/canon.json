@@ -1,6 +1,6 @@
 {
-  "version": "1.2",
-  "updatedAt": "2026-12-05",
+  "version": "1.3",
+  "updatedAt": "2026-12-08",
   "corpusRange": "CC-01 to CC-265",
   "confidence": 79,
   "refreshCadenceHours": 72,
@@ -64,7 +64,7 @@
       "id": "four-mountains",
       "kind": "framework",
       "title": "The Four Mountains",
-      "text": "Easy (no resistance, no fruit: \"If it's easy, it's an ambush\"), Easier (real challenge within your gifts and scars; gives you margin to let others risk and grow; choosing it in the right season is NOT settling), Hard (the climb worth making), Hard-for-Hard's-Sake (ego, masochism, a way to avoid the Breakfast Table). \"Your Easier Mountain is someone's Harder Mountain.\" Indecision is a decision."
+      "text": "Easy (no resistance, no fruit; at best Easy Mountain is settling, at worst it's an ambush: \"If it's easy, it's an ambush\"), Easier (a different mountain from Easy; real challenge within your gifts and scars; Easier is NOT settling, because you choose it to make room, time, and margin to help and carry others where they might not get without you), Hard (the climb worth making), Hard-for-Hard's-Sake (ego, masochism, a way to avoid the Breakfast Table). \"Your Easier Mountain is someone's Harder Mountain.\" Indecision is a decision."
     },
     {
       "id": "other-tools",
