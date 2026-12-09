@@ -1,8 +1,8 @@
 {
-  "version": "1.3",
-  "updatedAt": "2026-12-08",
+  "version": "1.4",
+  "updatedAt": "2026-12-09",
   "source": "HoldFast CoachClint Media",
-  "totalItems": 18,
+  "totalItems": 27,
   "refreshCadenceHours": 72,
   "usage": "Real recordings of Clint only. Each item is a short, RC-approved segment of a public YouTube video, played through the embedUrl so only start to end plays. Offer at most one clip per reply and never repeat a clip in a huddle. Never offer a clip during the crisis protocol. Show the 'Watch on YouTube' link (watchUrl) as a fallback. Do not quote clips as written Canon. When two clips share a topic, prefer the item with priority 1. Clips that share a series should not be offered on the same reply; a related clip may follow later in the huddle.",
   "items": [
@@ -664,6 +664,304 @@
       "label": "Hear Clint on The Four Mountains (32s)",
       "approved": true,
       "aspect": "10:9"
+    },
+    {
+      "id": "sh-pursuing-elite",
+      "title": "PursuingElite",
+      "topic": "PursuingElite",
+      "source": "GDS Wealth Management (YouTube Short)",
+      "topics": [
+        "pursuing-elite"
+      ],
+      "mapTags": [
+        "BallField",
+        "BoardRoom"
+      ],
+      "keywords": [
+        "reward for excellence",
+        "excellent or elite",
+        "excellent vs elite",
+        "excellent versus elite",
+        "not done yet",
+        "pursuing elite",
+        "stay restless",
+        "reload when others are relaxing"
+      ],
+      "videoId": "PQ9nYlIVJ7c",
+      "start": 0,
+      "end": 58,
+      "lengthSec": 58,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/PQ9nYlIVJ7c?start=0&end=58&rel=0&modestbranding=1&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=PQ9nYlIVJ7c&t=0s",
+      "label": "Hear Clint on PursuingElite (58s)",
+      "approved": true,
+      "aspect": "9:16",
+      "priority": 2,
+      "preferredFor": "conversation"
+    },
+    {
+      "id": "sh-hard-day-not-bad-day",
+      "title": "Hard Days vs Bad Days",
+      "topic": "Hard Days vs Bad Days",
+      "source": "Coffee Time With Carlos Machado (YouTube Short)",
+      "topics": [
+        "hard-day-not-bad-day"
+      ],
+      "mapTags": [
+        "BallField",
+        "BreakfastTable"
+      ],
+      "keywords": [
+        "bad day",
+        "had a bad day",
+        "rough day",
+        "hard day",
+        "no bad days",
+        "hard days not bad days",
+        "did i learn something today"
+      ],
+      "videoId": "p7GKth-XpBc",
+      "start": 0,
+      "end": 39,
+      "lengthSec": 39,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/p7GKth-XpBc?start=0&end=39&rel=0&modestbranding=1&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=p7GKth-XpBc&t=0s",
+      "label": "Hear Clint on Hard Days vs Bad Days (39s)",
+      "approved": true,
+      "aspect": "9:16",
+      "priority": 2,
+      "preferredFor": "conversation"
+    },
+    {
+      "id": "sh-hard-now-easy-later",
+      "title": "Hard Now, Easy Later",
+      "topic": "Hard Now, Easy Later",
+      "source": "Vetted Conversations (YouTube Short)",
+      "topics": [
+        "hard-now-easy-later"
+      ],
+      "mapTags": [
+        "BallField",
+        "BoardRoom"
+      ],
+      "keywords": [
+        "hard now, easy later",
+        "hard now easy later",
+        "most of winning is lasting",
+        "stumble upwards",
+        "make new mistakes",
+        "new scars",
+        "best pain medicine",
+        "thinking about somebody else"
+      ],
+      "videoId": "fs2_X2HcQj0",
+      "start": 0,
+      "end": 31,
+      "lengthSec": 31,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/fs2_X2HcQj0?start=0&end=31&rel=0&modestbranding=1&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=fs2_X2HcQj0&t=0s",
+      "label": "Hear Clint on Hard Now, Easy Later (31s)",
+      "approved": true,
+      "aspect": "9:16",
+      "priority": 2,
+      "preferredFor": "conversation"
+    },
+    {
+      "id": "sh-maps-wrong-vs-lost",
+      "title": "Wrong vs Lost",
+      "topic": "Wrong vs Lost",
+      "source": "Price of Admission Podcast with Tony Haberer (YouTube Short)",
+      "topics": [
+        "maps-wrong-vs-lost"
+      ],
+      "mapTags": [
+        "BoardRoom",
+        "BallField",
+        "BreakfastTable"
+      ],
+      "keywords": [
+        "wrong and lost",
+        "wrong or lost",
+        "worst i'll ever be is wrong",
+        "favorite weapon",
+        "feel lost",
+        "i'm lost",
+        "lost on this map",
+        "need a map"
+      ],
+      "videoId": "m9ipaJklAVU",
+      "start": 0,
+      "end": 23,
+      "lengthSec": 23,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/m9ipaJklAVU?start=0&end=23&rel=0&modestbranding=1&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=m9ipaJklAVU&t=0s",
+      "label": "Hear Clint on Wrong vs Lost (23s)",
+      "approved": true,
+      "aspect": "9:16",
+      "priority": 2,
+      "preferredFor": "conversation"
+    },
+    {
+      "id": "sh-all-the-way-home",
+      "title": "Coming All the Way Home",
+      "topic": "Coming All the Way Home",
+      "source": "Coffee Time With Carlos Machado (YouTube Short)",
+      "topics": [
+        "all-the-way-home"
+      ],
+      "mapTags": [
+        "BreakfastTable",
+        "BoardRoom"
+      ],
+      "keywords": [
+        "all the way home",
+        "come all the way home",
+        "home doesn't know why you're here",
+        "here but not home",
+        "gone too much",
+        "not home enough",
+        "work is crowding out home"
+      ],
+      "videoId": "VQTTrMoVC4o",
+      "start": 0,
+      "end": 43,
+      "lengthSec": 43,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/VQTTrMoVC4o?start=0&end=43&rel=0&modestbranding=1&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=VQTTrMoVC4o&t=0s",
+      "label": "Hear Clint on Coming All the Way Home (43s)",
+      "approved": true,
+      "aspect": "9:16",
+      "priority": 2,
+      "preferredFor": "conversation"
+    },
+    {
+      "id": "sh-boardroom-vs-breakfast-table",
+      "title": "Boardroom and Breakfast Table",
+      "topic": "Boardroom and Breakfast Table",
+      "source": "Coffee Time With Carlos Machado (YouTube Short)",
+      "topics": [
+        "boardroom-vs-breakfast-table"
+      ],
+      "mapTags": [
+        "BoardRoom",
+        "BreakfastTable"
+      ],
+      "keywords": [
+        "great in the boardroom",
+        "trash at the breakfast table",
+        "boardroom and breakfast table",
+        "succeeding at work failing at home",
+        "what not to do",
+        "lead at work but not at home"
+      ],
+      "videoId": "OFw_sNFDdT8",
+      "start": 0,
+      "end": 47,
+      "lengthSec": 47,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/OFw_sNFDdT8?start=0&end=47&rel=0&modestbranding=1&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=OFw_sNFDdT8&t=0s",
+      "label": "Hear Clint on Boardroom and Breakfast Table (47s)",
+      "approved": true,
+      "aspect": "9:16",
+      "priority": 2,
+      "preferredFor": "conversation"
+    },
+    {
+      "id": "sh-time-stewardship",
+      "title": "Stewarding Your Time",
+      "topic": "Stewarding Your Time",
+      "source": "GDS Wealth Management (YouTube Short)",
+      "topics": [
+        "time-stewardship"
+      ],
+      "mapTags": [
+        "BreakfastTable",
+        "BoardRoom"
+      ],
+      "keywords": [
+        "steward your time",
+        "steward or steal",
+        "stewarded the time",
+        "stole or stewarded",
+        "how much time i have",
+        "how much time i have left",
+        "time stewardship"
+      ],
+      "videoId": "n0TyGXL4nj0",
+      "start": 0,
+      "end": 47,
+      "lengthSec": 47,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/n0TyGXL4nj0?start=0&end=47&rel=0&modestbranding=1&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=n0TyGXL4nj0&t=0s",
+      "label": "Hear Clint on Stewarding Your Time (47s)",
+      "approved": true,
+      "aspect": "9:16",
+      "priority": 2,
+      "preferredFor": "conversation"
+    },
+    {
+      "id": "sh-quit-your-why",
+      "title": "Quitting and Your Why",
+      "topic": "Quitting and Your Why",
+      "source": "Mike Ritland (YouTube Short)",
+      "topics": [
+        "quit-your-why"
+      ],
+      "mapTags": [
+        "BallField"
+      ],
+      "keywords": [
+        "want to quit",
+        "thinking about quitting",
+        "about to quit",
+        "doing it for somebody else",
+        "prove someone wrong",
+        "dragon you want to slay",
+        "why people quit"
+      ],
+      "videoId": "L5qmGBYKhfk",
+      "start": 0,
+      "end": 30,
+      "lengthSec": 30,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/L5qmGBYKhfk?start=0&end=30&rel=0&modestbranding=1&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=L5qmGBYKhfk&t=0s",
+      "label": "Hear Clint on Quitting and Your Why (30s)",
+      "approved": true,
+      "aspect": "9:16",
+      "priority": 2,
+      "preferredFor": "conversation"
+    },
+    {
+      "id": "sh-curiosity-questions-courage",
+      "title": "Curiosity and Courage",
+      "topic": "Curiosity and Courage",
+      "source": "Coffee Time With Carlos Machado (YouTube Short)",
+      "topics": [
+        "curiosity-questions-courage"
+      ],
+      "mapTags": [
+        "BoardRoom",
+        "BallField"
+      ],
+      "keywords": [
+        "courageous questions",
+        "afraid to ask questions",
+        "authenticity is vulnerability",
+        "ask the dumb question",
+        "best teams ask questions",
+        "vulnerability and authenticity"
+      ],
+      "videoId": "XrwiUGj28r0",
+      "start": 0,
+      "end": 35,
+      "lengthSec": 35,
+      "embedUrl": "https://www.youtube-nocookie.com/embed/XrwiUGj28r0?start=0&end=35&rel=0&modestbranding=1&playsinline=1",
+      "watchUrl": "https://www.youtube.com/watch?v=XrwiUGj28r0&t=0s",
+      "label": "Hear Clint on Curiosity and Courage (35s)",
+      "approved": true,
+      "aspect": "9:16",
+      "priority": 2,
+      "preferredFor": "conversation"
     }
   ]
 }
