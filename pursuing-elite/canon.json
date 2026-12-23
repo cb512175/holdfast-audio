@@ -1,7 +1,7 @@
 {
-  "version": "1.5-pe",
-  "sourceCanonVersion": "1.5",
-  "updatedAt": "2026-12-22",
+  "version": "1.5.1-pe",
+  "sourceCanonVersion": "1.5.1",
+  "updatedAt": "2026-12-23",
   "corpusRange": "CC-01 to CC-265",
   "confidence": 79,
   "refreshCadenceHours": 72,
@@ -118,8 +118,8 @@
     {
       "id": "four-two",
       "kind": "framework",
-      "title": "The 4/2 (PursuingElite Coaches Guide, Dec 21, 2026)",
-      "text": "The 4/2 is a Design suggestion for Tribalism, not a rule. Six questions. To myself: 4 technical (\"how do I get better at what I do for the Tribe\") and 2 personal (\"why do I think the way I think\"). To my Tribemates: 2 technical (\"enough to be grateful and helpful\") and 4 personal (\"why they do what they do, and how our BoardRoom work can bless their Breakfast Table\"). Micro-impact: within five business days, ask one Tribemate 2 personal questions and 1 technical. Say, \"You choose what to answer.\" No one is pressed."
+      "title": "The 4What/Why•2What/Why Way (formerly The 4/2) (PursuingElite Coaches Guide, Dec 21, 2026; evolved Dec 23, 2026)",
+      "text": "The 4/2 has evolved into the 4What/Why•2What/Why Way. It is a Design suggestion for Tribalism, not a rule. Curiosity, once again, reveals itself as the rocket fuel for good things. The way to become Tribal is to (a) learn more about WHAT our Teammates do to help us win the day, and WHY they work as hard as they do in this profession, and (b) to become ever-better at our craft, and understanding more about WHY we work as hard as we do in this profession. We ask our Teammates 4Why2What questions. 4 questions about WHY they do what they do — their story, what their goals beyond the BoardRoom are, what they want to accomplish in the months/years ahead. And we ask our Teammates 2 questions about WHAT they do to help us win the day. And we ask ourselves 4What2Why questions. 4 questions about WHAT we do to help us all win the day, and how we can refine and improve and grow our craftsmanship. And 2 questions about WHY we do what we do and what we want to accomplish beyond the BoardRoom Map in the next months and years. Earlier framing (PursuingElite Coaches Guide, Dec 21, 2026), kept for continuity: six questions. To myself: 4 technical (\"how do I get better at what I do for the Tribe\") and 2 personal (\"why do I think the way I think\"). To my Tribemates: 2 technical (\"enough to be grateful and helpful\") and 4 personal (\"why they do what they do, and how our BoardRoom work can bless their Breakfast Table\"). Micro-impact: within five business days, ask one Tribemate 2 personal questions and 1 technical. Say, \"You choose what to answer.\" No one is pressed."
     },
     {
       "id": "pe-reading-the-road",
